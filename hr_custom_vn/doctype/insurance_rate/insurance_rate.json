@@ -1,0 +1,90 @@
+{
+  "actions": [],
+  "creation": "2024-01-01 00:00:00",
+  "doctype": "DocType",
+  "engine": "InnoDB",
+  "field_order": [
+    "year",
+    "social_insurance_rate",
+    "health_insurance_rate",
+    "unemployment_insurance_rate",
+    "column_break_4",
+    "max_salary_cap",
+    "is_active",
+    "notes"
+  ],
+  "fields": [
+    {
+      "fieldname": "year",
+      "fieldtype": "Int",
+      "in_list_view": 1,
+      "label": "Năm",
+      "reqd": 1
+    },
+    {
+      "fieldname": "social_insurance_rate",
+      "fieldtype": "Percent",
+      "label": "Tỷ lệ BHXH (%)",
+      "reqd": 1
+    },
+    {
+      "fieldname": "health_insurance_rate",
+      "fieldtype": "Percent",
+      "label": "Tỷ lệ BHYT (%)",
+      "reqd": 1
+    },
+    {
+      "fieldname": "unemployment_insurance_rate",
+      "fieldtype": "Percent",
+      "label": "Tỷ lệ BHTN (%)",
+      "reqd": 1
+    },
+    {
+      "fieldname": "column_break_4",
+      "fieldtype": "Column Break"
+    },
+    {
+      "fieldname": "max_salary_cap",
+      "fieldtype": "Currency",
+      "label": "Mức lương tối đa đóng BH"
+    },
+    {
+      "default": "1",
+      "fieldname": "is_active",
+      "fieldtype": "Check",
+      "label": "Đang áp dụng"
+    },
+    {
+      "fieldname": "notes",
+      "fieldtype": "Small Text",
+      "label": "Ghi chú"
+    }
+  ],
+  "links": [],
+  "modified": "2024-01-01 00:00:00",
+  "modified_by": "Administrator",
+  "module": "HR Custom VN",
+  "name": "Insurance Rate",
+  "owner": "Administrator",
+  "permissions": [
+    {
+      "create": 1,
+      "delete": 1,
+      "email": 1,
+      "export": 1,
+      "print": 1,
+      "read": 1,
+      "report": 1,
+      "role": "System Manager",
+      "share": 1,
+      "write": 1
+    },
+    {
+      "read": 1,
+      "role": "HR Manager"
+    }
+  ],
+  "sort_field": "modified",
+  "sort_order": "DESC",
+  "track_changes": 1
+}

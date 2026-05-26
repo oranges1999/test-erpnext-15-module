@@ -1,0 +1,92 @@
+{
+  "actions": [],
+  "creation": "2024-01-01 00:00:00",
+  "doctype": "DocType",
+  "engine": "InnoDB",
+  "field_order": [
+    "holiday_name",
+    "holiday_date",
+    "type",
+    "recurring_yearly",
+    "column_break_4",
+    "description",
+    "amended_from"
+  ],
+  "fields": [
+    {
+      "fieldname": "holiday_name",
+      "fieldtype": "Data",
+      "in_list_view": 1,
+      "label": "Tên ngày lễ",
+      "reqd": 1
+    },
+    {
+      "fieldname": "holiday_date",
+      "fieldtype": "Date",
+      "in_list_view": 1,
+      "label": "Ngày",
+      "reqd": 1
+    },
+    {
+      "fieldname": "type",
+      "fieldtype": "Select",
+      "in_list_view": 1,
+      "label": "Loại",
+      "options": "Âm lịch\nDương lịch",
+      "reqd": 1
+    },
+    {
+      "default": "1",
+      "fieldname": "recurring_yearly",
+      "fieldtype": "Check",
+      "label": "Lặp hàng năm"
+    },
+    {
+      "fieldname": "column_break_4",
+      "fieldtype": "Column Break"
+    },
+    {
+      "fieldname": "description",
+      "fieldtype": "Small Text",
+      "label": "Ghi chú"
+    },
+    {
+      "fieldname": "amended_from",
+      "fieldtype": "Link",
+      "label": "Amended From",
+      "no_copy": 1,
+      "options": "Vietnam Holiday",
+      "print_hide": 1,
+      "read_only": 1,
+      "search_index": 1
+    }
+  ],
+  "is_submittable": 1,
+  "links": [],
+  "modified": "2024-01-01 00:00:00",
+  "modified_by": "Administrator",
+  "module": "HR Custom VN",
+  "name": "Vietnam Holiday",
+  "owner": "Administrator",
+  "permissions": [
+    {
+      "create": 1,
+      "delete": 1,
+      "email": 1,
+      "export": 1,
+      "print": 1,
+      "read": 1,
+      "report": 1,
+      "role": "HR Manager",
+      "share": 1,
+      "write": 1
+    },
+    {
+      "read": 1,
+      "role": "Employee"
+    }
+  ],
+  "sort_field": "modified",
+  "sort_order": "DESC",
+  "track_changes": 1
+}
